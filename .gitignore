@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+# raw data is downloaded by src/download_data.py
+data/raw/*.gz
+# rebuilt by src/run_all.py (about 55 MB)
+output/model/
+output/*.sqlite

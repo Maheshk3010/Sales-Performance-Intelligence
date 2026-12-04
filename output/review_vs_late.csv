@@ -1,0 +1,3 @@
+is_late,orders,avg_review,low_review_share
+False,89182,4.2912,0.0925
+True,6378,2.2706,0.6242

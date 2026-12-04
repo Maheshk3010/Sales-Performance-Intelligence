@@ -1,0 +1,13 @@
+table,check,rows_affected,action
+reviews,Orders with more than one review,547,Kept the latest answered review
+products,Categories missing from the translation table,13,Translated manually (2 categories)
+products,Products without a category,610,Category set to 'unknown'
+orders,Delivered status but no delivery date,8,Excluded from delivery KPIs
+orders,Not delivered but has a delivery date,6,"Kept; status is used, delivery date ignored"
+orders,Handed to carrier before purchase time,166,Flagged; carrier date not used in KPIs
+orders,Delivered to customer before handed to carrier,23,Flagged; delivery KPIs use purchase -> delivery only
+orders,Purchased outside 2017-01 to 2018-08 (thin months),349,Excluded from all KPIs
+payments,Payment reconciliation: Matched,98416,Report only; revenue uses item prices
+payments,Payment reconciliation: Payment but no items,775,Report only; revenue uses item prices
+payments,Payment reconciliation: Difference > R$1,249,Report only; revenue uses item prices
+payments,Payment reconciliation: Items but no payment,1,Report only; revenue uses item prices

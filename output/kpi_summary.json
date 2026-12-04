@@ -1,0 +1,115 @@
+{
+  "orders_in_window": 99092,
+  "fulfilled_orders": 97905,
+  "revenue_brl": 13449529.68,
+  "freight_brl": 2234177.06,
+  "aov_brl": 137.37,
+  "revenue_jan_aug_2017": 3080850.81,
+  "revenue_jan_aug_2018": 7341037.41,
+  "orders_jan_aug_2017": 22562,
+  "orders_jan_aug_2018": 53530,
+  "peak_month": "2017-11",
+  "peak_month_orders": 7421,
+  "oct_2017_orders": 4547,
+  "delivered_orders": 96203,
+  "late_rate": 0.0679,
+  "median_delivery_days": 10.2,
+  "median_promised_days": 24.0,
+  "on_time_avg_review": 4.29,
+  "late_avg_review": 2.27,
+  "on_time_low_share": 0.0925,
+  "late_low_share": 0.6242,
+  "b8_14_on_time_low": 0.0877,
+  "b8_14_late_low": 0.3269,
+  "b8_14_p": 3.36e-49,
+  "late_reviews_before_delivery_share": 0.7446,
+  "on_time_reviews_before_delivery_share": 0.0025,
+  "after_on_time_low_share": 0.0923,
+  "after_late_low_share": 0.2511,
+  "after_on_time_avg_review": 4.29,
+  "after_late_avg_review": 3.53,
+  "after_b8_14": [
+    0.0876,
+    0.1429,
+    0.00739
+  ],
+  "after_b15_21": [
+    0.107,
+    0.2305,
+    1.5e-11
+  ],
+  "after_b22_30": [
+    0.1431,
+    0.2604,
+    1.62e-17
+  ],
+  "after_b0_7_late_orders": 46,
+  "after_b0_7_p": 0.746,
+  "promise_actual_late": {
+    "2017-11": [
+      23.0,
+      12.7,
+      0.124
+    ],
+    "2018-02": [
+      25.0,
+      14.3,
+      0.1413
+    ],
+    "2018-03": [
+      22.0,
+      13.4,
+      0.1896
+    ],
+    "2018-06": [
+      28.0,
+      8.0,
+      0.0116
+    ]
+  },
+  "route_sp_rj": [
+    8141,
+    0.1415,
+    12.83
+  ],
+  "route_sp_mg": [
+    7421,
+    0.053,
+    10.79
+  ],
+  "high_late_sellers_revenue_share": 0.0177,
+  "high_late_sellers_late_orders": 359,
+  "all_late_orders": 6531,
+  "sp_late": 0.045,
+  "sp_orders": 40399,
+  "sp_days": 7.2,
+  "rj_late": 0.1214,
+  "rj_orders": 12310,
+  "rj_days": 12.04,
+  "rj_avg_review": 3.97,
+  "sp_avg_review": 4.25,
+  "late_months_peak": [
+    {
+      "month": "2018-03",
+      "late_rate": 0.1896
+    },
+    {
+      "month": "2018-02",
+      "late_rate": 0.1413
+    }
+  ],
+  "sellers": 3029,
+  "top10pct_sellers": 302,
+  "top10pct_revenue_share": 0.6731,
+  "sellers_50plus_delivered": 417,
+  "sellers_50plus_late_over_15pct": 17,
+  "top_category": "health_beauty",
+  "top_category_share": 0.093,
+  "top5_category_share": 0.3986,
+  "customers": 94703,
+  "repeat_customer_share": 0.0303,
+  "credit_card_share": 0.7547,
+  "boleto_share": 0.1989,
+  "paid_no_items_orders": 775,
+  "paid_no_items_value": 162591.95
+}
